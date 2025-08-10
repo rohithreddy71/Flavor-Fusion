@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flavor & Fusion</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        background-color: #f5f5f5;
+        background-image: url("images/bg\ img.png");
+        background-repeat: no-repeat;
+        background-size: cover;
+      }
+
+      .navbar {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 20px;
+        color: white;
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 60px;
+        z-index: 1000;
+      }
+
+      .navbar img {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+
+      .navbar-title {
+        font-size: 24px;
+        font-weight: bold;
+        flex-grow: 1;
+        text-align: center;
+      }
+
+      .navbar .links {
+        display: flex;
+        gap: 20px;
+      }
+
+      .navbar a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 16px;
+      }
+
+      .navbar a:hover {
+        color: #ffd700;
+      }
+
+      .navbar a i {
+        font-size: 20px;
+      }
+
+      .container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 100vh;
+        padding-top: 60px;
+      }
+
+      .card {
+        background: white;
+        padding: 40px;
+        width: 500px;
+        text-align: center;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        border-radius: 12px;
+      }
+
+      .card h1 {
+        margin-bottom: 15px;
+        font-size: 28px;
+      }
+
+      .card p {
+        font-size: 16px;
+        color: #555;
+        margin-bottom: 20px;
+      }
+
+      .card a {
+        display: inline-block;
+        text-decoration: none;
+        background-color: #ff6600;
+        color: white;
+        padding: 12px 20px;
+        border-radius: 8px;
+        font-size: 18px;
+        transition: 0.3s;
+      }
+
+      .card a:hover {
+        background-color: #e65c00;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="navbar">
+      <img src="logo.png" alt="Restaurant Logo" />
+      <h1 class="navbar-title">Flavor & Fusion</h1>
+      <div class="links">
+        <a href="main.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="cart.html"><i class="fas fa-shopping-cart"></i></a>
+      </div>
+    </header>
+
+    <div class="container">
+      <div class="card">
+        <h1>Welcome to Our Restaurant</h1>
+        <p>
+          Flavor & Fusion is a culinary destination where diverse flavors come
+          together to create an unforgettable dining experience. We blend
+          traditional recipes with modern twists, using the freshest ingredients
+          to craft dishes that delight every palate.
+        </p>
+        <a href="menu.html">View Menu</a>
+      </div>
+    </div>
+  </body>
+</html>
