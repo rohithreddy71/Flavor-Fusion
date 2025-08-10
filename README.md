@@ -10,7 +10,7 @@ Interactive menu page with categorized dishes (menu.html)
 
 Shopping cart page with quantity controls (cart.html styled via cart.css)
 
-Shopping Cart
+#Shopping Cart
 
 Add items to cart with image, name, and price
 
@@ -18,7 +18,7 @@ Quantity update support
 
 Persistent cart using localStorage
 
-Backend API (Node.js + Express + MongoDB)
+#Backend API (Node.js + Express + MongoDB)
 
 Order management: Save orders with table number, items, and total
 
@@ -26,13 +26,13 @@ Recommendation system: Suggests the most popular dish from recent orders, or a r
 
 REST API endpoints for POST /api/orders, GET /api/orders, GET /api/recommendation
 
-Styling
+#Styling
 
 Modern UI with gradient headers (style.css and cart.css)
 
 Mobile-friendly navigation bars
 
-🗂️ Project Structure
+#🗂️ Project Structure
 perl
 Copy
 Edit
